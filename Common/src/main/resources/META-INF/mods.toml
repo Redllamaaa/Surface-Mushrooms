@@ -29,6 +29,6 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.surfacemushrooms]]
     modId="minecraft"
     mandatory=true
-    versionRange="[26.3]"
+    versionRange="[26.4]"
     ordering="NONE"
     side="BOTH"
