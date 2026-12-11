@@ -21,7 +21,7 @@ jobs:
           BEFORE: ${{ github.event.before }}
         run: |
           # New branches and force-pushes: the old commit is unavailable, so skip.
-          git cat-file -e "$BEFORE^{commit}" 2>/dev/null || exit 0
+          [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null || exit 0
           old=$(git show "$BEFORE:gradle.properties" | sed -n 's/^version=//p')
           new=$(sed -n 's/^version=//p' gradle.properties)
           if [ "$old" = "$new" ]; then
