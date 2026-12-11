@@ -1,6 +1,6 @@
 package com.serilum.surfacemushrooms.events;
 
-import com.natamus.collective.data.GlobalVariables;
+import com.serilum.collective.data.GlobalVariables;
 import net.minecraft.core.BlockPos;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
@@ -46,7 +46,7 @@ public class MushroomBlockEvent {
 				itemstack.shrink(1);
 			}
 
-			world.playSound(player, player.getX(), player.getY(), player.getZ(), SoundEvents.GRASS_PLACE, SoundSource.BLOCKS, 0.5F, 0.4F / (GlobalVariables.random.nextFloat() * 0.4F + 0.8F));
+			SoundEvents.GRASS.placeSound().ifPresent(sound -> world.playSound(player, player.getX(), player.getY(), player.getZ(), sound.value(), SoundSource.BLOCKS, 0.5F, 0.4F / (GlobalVariables.random.nextFloat() * 0.4F + 0.8F)));
 			return false;
 		}
 		return true;

@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.surfacemushrooms]]
     modId="collective"
     type="required"
-    versionRange="[8.40,)"
+    versionRange="[8.93,)"
     ordering="NONE"
     side="BOTH"
 
